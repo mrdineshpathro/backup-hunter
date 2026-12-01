@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "backup-file-finder"
+version = "2.0.0"
+description = "Authorized web-server backup and secret exposure scanner"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+  {name = "Mr. Dinesh Patro"},
+]
+keywords = ["security", "backup", "web", "scanner", "kali-linux"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+]
+dependencies = [
+  "requests>=2.31,<3",
+  "urllib3>=2.0,<3",
+  "tabulate>=0.9,<1",
+  "tqdm>=4.66,<5",
+  "colorama>=0.4.6,<1",
+]
+
+[project.optional-dependencies]
+full = [
+  "rich>=13.7,<15",
+  "dnslib>=0.9,<1",
+  "playwright>=1.40,<2",
+]
+
+[project.urls]
+Homepage = "https://github.com/mrdineshpathro/backup-hunter"
+Repository = "https://github.com/mrdineshpathro/backup-hunter"
+Author = "https://github.com/mrdineshpathro"
+Instagram = "https://www.instagram.com/mr_dineshpatro"
+Support = "https://buymeacoffee.com/mrdineshpatro"
+
+[project.scripts]
+backup-finder = "backup_finder_v2:main"
+
+[tool.setuptools]
+py-modules = ["backup_finder_v2"]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 120
+
+[tool.pytest.ini_options]
+addopts = "-q"

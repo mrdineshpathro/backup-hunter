@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.log
+.bff_history.json
+.bff_checkpoint_*.json
+bff_v2_report_*
+screenshots
+build
+dist
+*.egg-info

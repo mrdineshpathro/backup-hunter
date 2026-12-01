@@ -1,0 +1,10 @@
+# Full v2 installation for Kali Linux / Python 3.9+.
+requests>=2.31,<3
+urllib3>=2.0,<3
+tabulate>=0.9,<1
+tqdm>=4.66,<5
+colorama>=0.4.6,<1
+rich>=13.7,<15
+dnslib>=0.9,<1
+# Optional browser automation for --screenshot; install browser binaries separately.
+playwright>=1.40,<2
