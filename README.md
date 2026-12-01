@@ -34,10 +34,6 @@ DNS issues, and TLS weaknesses.
 > upload files, exploit vulnerabilities, or send active Heartbleed payloads.
 
 
-## Documentation
-
-- [GitHub Wiki](https://github.com/mrdineshpathro/backup-hunter/wiki)
-
 The version-controlled wiki source is under [`docs/wiki/`](docs/wiki/Home.md):
 
 - [Home and navigation](docs/wiki/Home.md)
