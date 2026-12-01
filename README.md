@@ -33,10 +33,6 @@ DNS issues, and TLS weaknesses.
 > and bounded, non-destructive inspection. It does not use discovered secrets,
 > upload files, exploit vulnerabilities, or send active Heartbleed payloads.
 
-## Screenshot
-
-> **Screenshot placeholder:** add an authorized lab terminal capture at
-> `docs/screenshot-placeholder.png` when publishing the repository.
 
 ## Features
 
