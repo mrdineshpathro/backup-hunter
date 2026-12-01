@@ -309,6 +309,20 @@ localhost report-format smoke scan, builds the package, and validates the
 Docker help command. Network-dependent integrations remain opt-in through
 `BFF_RUN_HTTPBUN=1`.
 
+### GitHub Packages
+
+`.github/workflows/publish-package.yml` builds the wheel and source archive and
+publishes them to the GitHub Packages Python registry when a release is
+published. It also supports manually publishing an existing tag:
+
+```bash
+gh workflow run publish-package.yml --ref main -f tag=v2.0.0
+```
+
+Installing from GitHub Packages requires GitHub package-read authentication in
+the consuming environment; do not put credentials in shell history, source
+files, or reports.
+
 ## Files
 
 - `backup_finder_v2.py` — complete scanner and report generator.
