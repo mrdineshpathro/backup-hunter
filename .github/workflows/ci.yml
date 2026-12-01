@@ -14,7 +14,9 @@ env:
 jobs:
   test:
     name: Python ${{ matrix.python-version }}
-    runs-on: ubuntu-latest
+    # Ubuntu 22.04 keeps a compatible runner/tool cache for the supported
+    # Python 3.9 floor; newer versions remain covered by this same matrix.
+    runs-on: ubuntu-22.04
     timeout-minutes: 15
     strategy:
       fail-fast: false
