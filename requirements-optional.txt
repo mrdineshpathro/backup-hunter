@@ -1,0 +1,5 @@
+# Optional v2 modules. The scanner has dependency-free fallbacks.
+rich>=13.7,<15
+dnslib>=0.9,<1
+# Install browser binaries separately when --screenshot is required.
+playwright>=1.40,<2
