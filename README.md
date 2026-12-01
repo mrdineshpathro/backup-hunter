@@ -34,6 +34,19 @@ DNS issues, and TLS weaknesses.
 > upload files, exploit vulnerabilities, or send active Heartbleed payloads.
 
 
+## Documentation
+
+The version-controlled wiki source is under [`docs/wiki/`](docs/wiki/Home.md):
+
+- [Home and navigation](docs/wiki/Home.md)
+- [Getting Started](docs/wiki/Getting-Started.md)
+- [CLI Reference](docs/wiki/CLI-Reference.md)
+- [Safety and Privacy](docs/wiki/Safety-and-Privacy.md)
+- [Reports and CI](docs/wiki/Reports-and-CI.md)
+- [Architecture](docs/wiki/Architecture.md)
+- [Development](docs/wiki/Development.md)
+- [Troubleshooting](docs/wiki/Troubleshooting.md)
+
 ## Features
 
 ### Scanning engine
