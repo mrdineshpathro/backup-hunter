@@ -1,4 +1,4 @@
-name: Publish Python package
+name: Build release packages
 
 on:
   release:
@@ -12,8 +12,7 @@ on:
         type: string
 
 permissions:
-  contents: read
-  packages: write
+  contents: write
 
 env:
   PYTHONUNBUFFERED: "1"
@@ -42,9 +41,8 @@ jobs:
           python -m build --wheel --sdist
           python -m twine check dist/*
 
-      - name: Publish wheel and source archive
+      - name: Attach packages to the GitHub release
         env:
-          TWINE_USERNAME: ${{ github.actor }}
-          TWINE_PASSWORD: ${{ secrets.GITHUB_TOKEN }}
-          TWINE_REPOSITORY_URL: https://pypi.pkg.github.com/${{ github.repository_owner }}
-        run: python -m twine upload --skip-existing dist/*
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: gh release upload "$RELEASE_TAG" dist/* --repo "$GITHUB_REPOSITORY" --clobber

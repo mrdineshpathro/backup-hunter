@@ -309,18 +309,20 @@ localhost report-format smoke scan, builds the package, and validates the
 Docker help command. Network-dependent integrations remain opt-in through
 `BFF_RUN_HTTPBUN=1`.
 
-### GitHub Packages
+### Release packages
 
-`.github/workflows/publish-package.yml` builds the wheel and source archive and
-publishes them to the GitHub Packages Python registry when a release is
-published. It also supports manually publishing an existing tag:
+`.github/workflows/publish-package.yml` builds the wheel and source archive,
+validates them with Twine, and attaches them to the GitHub Release when a
+release is published. It also supports manually packaging an existing tag:
 
 ```bash
 gh workflow run publish-package.yml --ref main -f tag=v2.0.0
 ```
 
-Installing from GitHub Packages requires GitHub package-read authentication in
-the consuming environment; do not put credentials in shell history, source
+GitHub Packages does not provide a PyPI-compatible Python registry for this
+project, so the supported distribution artifacts are attached to the GitHub
+Release. To publish to PyPI, configure a separate trusted-publishing workflow
+and PyPI project credentials; never put credentials in shell history, source
 files, or reports.
 
 ## Files
