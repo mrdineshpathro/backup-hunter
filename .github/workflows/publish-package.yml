@@ -20,7 +20,7 @@ env:
 
 jobs:
   publish:
-    name: Build and publish to GitHub Packages
+    name: Build and attach release packages
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
